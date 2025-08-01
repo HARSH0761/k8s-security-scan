@@ -1,0 +1,21 @@
+# Kubernetes Security Scan using Kubescape
+
+## Project Description
+This project sets up a local Kubernetes cluster using Minikube and runs a security scan using Kubescape based on the NSA framework.
+
+## Tools Used
+- Minikube (Kubernetes cluster)
+- Kubescape (Security scanning)
+
+## Steps Followed
+1. Installed Minikube locally
+2. Deployed a sample app (`hello-node`)
+3. Installed Kubescape via script
+4. Scanned the cluster using:
+kubescape scan framework nsa --format json --output kubescape-results.json
+
+5. Generated a report as JSON file.
+
+## Output
+See the file: `kubescape-results.json`
+
